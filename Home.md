@@ -10,24 +10,37 @@ Welcome to the Tech Trend Emporium App wiki!
 </p>
 
 ## Tech Trend Emporium
-Descripción
+Welcome to TechTrend Emporium, the store where the latest technology meets the trendiest fashion! Explore our exclusive collections of cutting-edge electronics, futuristic jewelry, and the latest fashion for men and women. Discover products that blend elegance with innovation. Make shopping a futuristic and stylish experience at TechTrend Emporium!
 
 ## Development team
 
 ### Erik Andrey Lamprea Rivero - Developer
-*Imagen*
-*Descripción*
+
 ***
 ### Carlos Eduardo Escobar Triana - Developer
-*Imagen*
-*Descripción* 
+
+***
+## Branch Strategy
+
+We've chosen [trunk-based development](https://www.atlassian.com/continuous-delivery/continuous-integration/trunk-based-development) as our branch strategy to streamline merging and integration phases, aligning with CI/CD principles. In this approach, developers merge small, frequent updates directly into the main branch, ensuring continuous integration and enabling rapid software delivery.
+
+Pull Requests (PRs) will serve as the gateway for making modifications to the main branch. Developers will create PRs for their changes, which will undergo review by at least two team members before merging. This ensures code quality, fosters collaboration, and minimizes the risk of introducing errors into the main branch.
+
+In summary, by adopting trunk-based development and enforcing a minimum of two approvals for PRs, we're establishing a robust development workflow that promotes agility, collaboration, and code quality, ultimately facilitating faster and more reliable software delivery.
+
 
 ## Development technologies and tools
 
 ### Git
+
 ### Github
+
 ### JIRA
+
 ### Springboot
+
 ### Java
 
+### Docker
 
+### AWS
