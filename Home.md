@@ -23,9 +23,9 @@ Welcome to TechTrend Emporium, the store where the latest technology meets the t
 
 We've chosen [trunk-based development](https://www.atlassian.com/continuous-delivery/continuous-integration/trunk-based-development) as our branch strategy to streamline merging and integration phases, aligning with CI/CD principles. In this approach, developers merge small, frequent updates directly into the main branch, ensuring continuous integration and enabling rapid software delivery.
 
-Pull Requests (PRs) will serve as the gateway for making modifications to the main branch. Developers will create PRs for their changes, which will undergo review by at least two team members before merging and also, should pass the checks specified in the CI/CD workflows. This ensures code quality, fosters collaboration, and minimizes the risk of introducing errors into the main branch.
+Pull Requests (PRs) will serve as the gateway for making modifications to the main branch. Developers will create PRs for their changes, which will undergo review by at least two team members (the one that makes the PR as github doesn't allow self reviewing and an additional reviewer) before merging and also, should pass the checks specified in the CI/CD workflows. This ensures code quality, fosters collaboration, and minimizes the risk of introducing errors into the main branch.
 
-In summary, by adopting trunk-based development and enforcing a minimum of two approvals for PRs, we're establishing a robust development workflow that promotes agility, collaboration, and code quality, ultimately facilitating faster and more reliable software delivery.
+In summary, by adopting trunk-based development and enforcing a minimum of one approval for PRs, we're establishing a robust development workflow that promotes agility, collaboration, and code quality, ultimately facilitating faster and more reliable software delivery.
 
 
 ## Development technologies and tools
