@@ -6,7 +6,6 @@ Welcome to the Tech Trend Emporium App wiki!
   <img src="https://github.com/escobartc/TTE-app/assets/55846521/7c113aed-1ce1-47f3-a20f-75eae6f06357")
 >
 
-
 </p>
 
 ## Tech Trend Emporium
