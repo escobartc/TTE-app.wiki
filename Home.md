@@ -3,7 +3,7 @@ Welcome to the Tech Trend Emporium App wiki!
 <p align="center">
   <b></b><br>
   <br><br>
-  <img src="https://github.com/escobartc/BackendChallenge/assets/55846521/42563c20-0cfa-41cb-9343-077b3a6b11d7")
+  <img src="https://github.com/escobartc/TTE/assets/55846521/42563c20-0cfa-41cb-9343-077b3a6b11d7")
 >
 </p>
 
