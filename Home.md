@@ -43,3 +43,7 @@ In summary, by adopting trunk-based development and enforcing a minimum of one a
 ### Docker
 
 ### AWS
+
+### SonarCloud
+
+### Junit
